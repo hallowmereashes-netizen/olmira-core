@@ -1,0 +1,6 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "rootDir": "src", "outDir": "dist", "composite": true, "noEmit": false, "declaration": true },
+  "references": [{ "path": "../provider-connectors" }],
+  "include": ["src/**/*.ts"]
+}

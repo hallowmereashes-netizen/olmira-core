@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/provider-connectors" },
+    { "path": "packages/stock-media-connectors" },
+    { "path": "packages/media-pipeline-utils" },
+    { "path": "packages/video-render-contracts" },
+    { "path": "packages/youtube-client" }
+  ]
+}
