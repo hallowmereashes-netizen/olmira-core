@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "@olmira/core-provider-connectors": "workspace:*",
-    "googleapis": "^176.0.0"
+    "googleapis": "^178.0.0"
   },
   "types": "dist/index.d.ts",
   "files": [
